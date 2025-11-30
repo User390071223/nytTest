@@ -1,0 +1,47 @@
+{
+  "name": "jewyorktimes",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@ai-sdk/groq": "^2.0.19",
+    "@radix-ui/themes": "^3.2.1",
+    "ai": "^5.0.44",
+    "an-array-of-english-words": "^2.0.0",
+    "bcryptjs": "^3.0.2",
+    "cheerio": "^1.1.2",
+    "class-variance-authority": "^0.7.1",
+    "framer-motion": "^12.23.13",
+    "groq-sdk": "^0.32.0",
+    "lucide-react": "^0.544.0",
+    "mongodb": "^6.19.0",
+    "next": "15.5.3",
+    "next-auth": "^4.24.11",
+    "openai": "^5.20.2",
+    "puppeteer": "^24.23.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-markdown": "^10.1.0",
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.8.1",
+    "word-list": "^4.1.0",
+    "zod": "^3.25.76",
+    "zod-to-json-schema": "^3.24.6"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.3",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
